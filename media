@@ -1,0 +1,25 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "inserisci tre numeri interi:" << endl;
+float a, b, c; 
+float media;
+    cout << "inserisci il primo numero";
+cin >> a; cout << endl;
+    cout << " inserisc il scondo numero";
+cin >> b; cout << endl;
+    cout << "inserisci il terzo numero";
+cin >> c; cout << endl;
+media= (a+b+c)/3;
+    cout << "ecco il risultato" << endl;
+cout << media;
+
+
+
+
+
+    
+}
+
+
